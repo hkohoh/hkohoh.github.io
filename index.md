@@ -8,25 +8,21 @@ I majored in Chemistry and Nanoscience and Computer Engineering and worked as a 
 My current research interests lie in advancing predictive simulations of molecules and materials by (i) improving scalable electronic-structure methods (HCI, DFT), (ii) developing hybrid quantum–classical surrogate models for chemistry as the most promising applications of quantum computing, and (iii) building reliable excited-state dynamics workflows with quantified uncertainty. Broadly, I am always keen on AI/ML tools to accelerate modeling and enhance decision-making within the scientific computing.
 
 ## Education
-* Ph.D. [Theoretical Chemistry, University of Wisconsin-Madison](https://chem.wisc.edu/theoretical-computational/), 2029 (Expected)
+* Ph.D. [Theoretical and Computational Chemistry, University of Wisconsin-Madison](https://chem.wisc.edu/theoretical-computational/), 2029 (Expected)
 * B.S. [Chemistry and Nanoscience, Ewha Womans University](https://myr.ewha.ac.kr/engchem/index.do)
   * Summa Cum Laude
   * Merit-based scholarships for 6 semesters
-  * Awarded full-year full-tuition waiver upon admission
+  * Awarded full-year full-tuition waiver for admission
 
 ## Research Experience
 
 - **Grad Intern**, Argonne National Lab, Math and Computer Science (MCS) Division, *Summer 2026*
-  
   - Advisor: Dr. Matthew Menickelly
-  - Mathematical foundations of a randomized algorithm
   
 - **Research Assistant**, UW–Madison, Department of Physics, *June 2025–Present*
-  
   - Advisor: Prof. Matthew Otten
   
 - **Undergrad Intern**, Gwangju Institute of Science and Technology (GIST), Department of Chemistry, *Summer 2019*
-  
   - Advisor: Prof. Yoonsoo Pang
   - [Metal-Enhanced Fluorescence](./assets/MEF_THEORY.pdf)
 
