@@ -59,7 +59,7 @@ The Minimal Light theme will respect the following variables, if set in your sit
 title: Your Name
 affiliation: Your Affiliation
 email: yourname (at) example.edu
-google_scholar: https://scholar.google.com/
+google_scholar: https://scholar.google.com/citations?user=H1whQG4AAAAJ&hl=en
 github_link: https://github.com/yaoyao-liu/minimal-light
 linkedin: https://www.linkedin.com/
 avatar: ./assets/img/avatar.png
