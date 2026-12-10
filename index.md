@@ -9,7 +9,7 @@ My current research interests lie in advancing predictive simulations of molecul
 
 ## Education
 * Ph.D. [Theoretical and Computational Chemistry, University of Wisconsin-Madison](https://chem.wisc.edu/theoretical-computational/), 2029 (Expected)
-* B.S. [Chemistry and Nanoscience, Ewha Womans University](https://myr.ewha.ac.kr/engchem/index.do)
+* B.S. [Chemistry and Nanoscience, Ewha Womans University](https://myr.ewha.ac.kr/engchem/index.do), 2021
   * Summa Cum Laude
   * Merit-based scholarships for 6 semesters
   * Awarded full-year full-tuition waiver for admission
